@@ -1,0 +1,22 @@
+﻿node,label,kind,lat,lon,berths
+Nanning,Nanning,inland,22.82,108.37,0
+Chongzuo,Chongzuo,inland,22.38,107.37,0
+Baise,Baise,inland,23.9,106.62,0
+Guigang,Guigang,inland,23.11,109.6,0
+Laibin,Laibin,inland,23.75,109.23,0
+Liuzhou,Liuzhou,inland,24.33,109.42,0
+Wuzhou,Wuzhou,inland,23.48,111.28,0
+Pingtang,Pingtang JK,canal,22.68,109.05,0
+Madao,Madao lock,lock,22.45,109.02,0
+Qishi,Qishi lock,lock,22.15,108.93,0
+Qingnian,Qingnian lock,lock,21.93,108.82,0
+Luwu,Luwu,canal,21.86,108.76,0
+Guangzhou,Guangzhou,seaport,23.1,113.45,14
+Qinzhou,Qinzhou,seaport,21.75,108.63,12
+Fangchenggang,Fangchenggang,seaport,21.69,108.33,6
+Beihai,Beihai,seaport,21.48,109.12,4
+Haiphong,Haiphong,overseas,20.86,106.75,0
+HCMC,Ho Chi Minh,overseas,10.75,106.67,0
+Singapore,Singapore,overseas,1.27,103.84,0
+PortKlang,Port Klang,overseas,3.0,101.4,0
+Jakarta,Jakarta,overseas,-6.1,106.88,0
