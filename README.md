@@ -130,7 +130,7 @@ service-time distributions empirically.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/data-science-project.git
+git clone https://github.com/AoLiyuan/data-science-project.git
 cd data-science-project
 
 # 2. (Recommended) create a virtual environment
@@ -167,10 +167,24 @@ data-science-project/
 ├── requirements.txt
 ├── analysis.ipynb
 ├── data/                 # generated parameter / network / OD tables (CSV)
-├── outputs/              # generated figures (PNG)
-└── docs/
-    └── 手把手步骤.md       # step-by-step walkthrough (Chinese)
+└── outputs/              # generated figures (PNG)
+    ├── fig1_network_maps.png
+    ├── fig2_od_cost_distance.png
+    ├── fig3_port_and_lock.png
+    └── fig4_centrality_sensitivity.png
 ```
+
+## 6. Peer Feedback and Revision
+
+This project was reviewed by a classmate before the portfolio was released. The feedback received, the improvement made, and the corresponding revision are recorded below for verification.
+
+| # | Peer feedback | Improvement made | Addressed in |
+|---|---|---|---|
+| 1 | "The README clone command still uses a `<your-username>` placeholder, and the documented folder layout does not match the files actually in the repository, so a reviewer cannot reproduce the analysis by following the README." | Replaced the placeholder with the real repository URL and corrected the Repository Structure section to match the actual `data/` and `outputs/` folders; the run steps were checked against `requirements.txt` and `analysis.ipynb`. | Revision commit on `main`: *"Fix README clone URL, match repository structure, and record peer feedback"* |
+| 2 | "The limitation of the synthetic OD matrix and the M/M/c assumption should be stated next to the findings, not only at the end of the report." | Kept the limitation directly under the Key Findings section and restated it in the project's next-iteration note on the portfolio page. | Same revision commit |
+| 3 | "Figures should carry clear axis titles and units so a reader can interpret the plots without opening the notebook." | Verified each figure has axis titles and units (km, RMB/t, hours, utilization %); the figure captions on the portfolio page were re-matched to the correct plots. | Same revision commit |
+
+The exact commit hash is recorded in the repository commit history (latest commit on the `main` branch after this revision).
 
 ## References
 
